@@ -1,0 +1,18 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: jeffs-typserif_server_1
+      APP_PORT: 3000
+
+  server:
+    image: ghcr.io/sudotea/typserif:2.5.4@sha256:027bb2edeb39947d1efa47a7a29d95af023175693b6f1e269d244118b4767c22
+    restart: on-failure
+    stop_grace_period: 1m
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
+    environment:
+      - COOKIE_SECRET=d730709044acada5178e9886cfca3b2ecc522a2dd498dcd0cb935678fcda34056a161265f1f703434b502c9988c6db1fe939ce3373c35b639dcff5d4bca001f4
+      - TRUST_PROXY_HEADERS=true
+      - RUST_LOG=info

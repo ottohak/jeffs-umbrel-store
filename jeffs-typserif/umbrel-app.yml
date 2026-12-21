@@ -1,0 +1,32 @@
+manifestVersion: 1
+id: jeffs-typserif
+name: Typserif
+tagline: Self-hosted collaborative Typst editor
+icon: https://sudotea.github.io/Typserif/assets/logo.png
+category: files
+version: "2.5.4"
+port: 3000
+description: >-
+  Typserif (formerly TypstDrive) is a self-hosted, collaborative web editor for
+  Typst. Write on one side, see the finished pages on the other, and work on the
+  same document with other people at the same time.
+
+
+  Includes a document drive, version history, templates, LaTeX support, WebDAV
+  access and scheduled backups to Nextcloud, WebDAV or S3.
+
+
+  Typserif is a community project, not affiliated with, endorsed by, or
+  supported by the official Typst project.
+developer: sudotea
+website: https://sudotea.github.io/Typserif/
+submitter: Jeff
+repo: https://github.com/sudotea/Typserif
+support: https://github.com/sudotea/Typserif/issues
+gallery: []
+releaseNotes: >-
+  First package: Typserif 2.5.4, pinned by image digest.
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
